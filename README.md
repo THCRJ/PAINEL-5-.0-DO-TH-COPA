@@ -23,3 +23,5 @@ Configure uma conta Auth para o encarregado e mantenha o papel de acesso adminis
 ## Banco
 Tabelas: `rr_obras`, `rr_funcionarios`, `rr_obra_funcionarios`, `rr_andamentos`, `rr_fotos_andamento`.
 Bucket privado: `rr-andamentos`.
+## Presença por obra
+A tela de detalhes de cada obra permite abrir a confirmação individual de presença por funcionário, registrar presente/ausente por data e iniciar contato pelo WhatsApp quando houver telefone cadastrado.
